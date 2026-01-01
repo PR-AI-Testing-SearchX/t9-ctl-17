@@ -1,3 +1,4 @@
+import Defaults
 import Foundation
 
 class Exporter {
@@ -67,5 +68,33 @@ class Exporter {
           }
         }
         """
+    }
+
+    static func paletteToJSON(pairs: [ColorPair], name: String?) -> String {
+        let isHistory = name == nil
+        let entries: [[String: String]] = pairs.map { pair in
+            var entry: [String: String] = [
+                "foreground": pair.foregroundHex,
+                "background": pair.backgroundHex,
+            ]
+            if isHistory {
+                entry["date"] = ISO8601DateFormatter().string(from: pair.date)
+            }
+            return entry
+        }
+
+        let wrapper: [String: Any] = [
+            "name": name ?? "Color History",
+            "colors": entries,
+        ]
+
+        if let data = try? JSONSerialization.data(
+            withJSONObject: wrapper, options: [.prettyPrinted, .sortedKeys]
+        ),
+            let json = String(data: data, encoding: .utf8)
+        {
+            return json
+        }
+        return "{}"
     }
 }
