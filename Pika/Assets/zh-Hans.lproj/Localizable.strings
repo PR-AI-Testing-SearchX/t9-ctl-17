@@ -1,0 +1,410 @@
+/* Pika */
+"app.name" = "Pika";
+
+/* Version */
+"app.version" = "版本";
+
+/* Build */
+"app.build" = "构建";
+
+/* Unknown */
+"app.unknown" = "未知";
+
+/* Designed by */
+"app.designed" = "设计者";
+
+/* Website */
+"app.website" = "网站";
+
+/* GitHub */
+"app.github" = "GitHub";
+
+/* Mac App Store */
+"app.store.mas" = "Mac App Store";
+
+/* Downloaded from the internet */
+"app.store.download" = "从互联网下载";
+
+/* Global Shortcut */
+"preferences.hotkey.title" = "全局快捷键";
+
+/* Set a global hotkey shortcut to invoke Pika */
+"preferences.hotkey.description" = "设置一个全局快捷键来唤起 Pika";
+
+/* Copy Settings */
+"preferences.copy.title" = "复制设置";
+
+/* Export color for */
+"preferences.copy.export" = "导出颜色为";
+
+/* Example output */
+"preferences.copy.export.example" = "示例输出";
+
+/* Export Format */
+"preferences.copy.format" = "导出格式";
+
+/* Unformatted */
+"preferences.copy.options.unformatted" = "无格式";
+
+/* Design Application */
+"preferences.copy.options.design" = "设计软件格式";
+
+/* CSS */
+"preferences.copy.options.css" = "CSS";
+
+/* SwiftUI */
+"preferences.copy.options.swiftui" = "SwiftUI";
+
+/* Automatically copy color to clipboard on pick */
+"preferences.copy.automatic" = "选择颜色后自动复制到剪贴板";
+
+/* Color Format */
+"preferences.format.title" = "颜色格式";
+
+/* Set your preferred display format for colors */
+"preferences.format.description" = "设置偏好的颜色显示格式";
+
+/* Set your RGB color space */
+"preferences.space.description" = "设置 RGB 色域";
+
+/* System Default */
+"preferences.space.default" = "系统默认";
+
+/* Hide Pika while picking */
+"preferences.pick.hide" = "选择颜色时隐藏 Pika";
+
+/* General Settings */
+"preferences.general.title" = "常规设置";
+
+/* Selection Settings */
+"preferences.selection.title" = "选择设置";
+
+/* Hide menu bar icon */
+"preferences.icon.description" = "隐藏菜单栏图标";
+
+/* Launch at login */
+"preferences.launch.description" = "登录时启动";
+
+/* Hide color names */
+"preferences.names.description" = "隐藏颜色名称";
+
+/* Subscribe to beta releases */
+"preferences.beta.description" = "订阅测试版发布";
+
+/* Float above windows */
+"preferences.float.description" = "窗口置顶";
+
+/* Always show Pika on launch */
+"preferences.show.description" = "启动时始终显示 Pika";
+
+/* App Settings */
+"preferences.app.title" = "应用设置";
+
+/* Menu bar */
+"preferences.app.menubar.title" = "菜单栏";
+
+/* Show in menu bar */
+"preferences.app.menubar.description" = "在菜单栏显示";
+
+/* Dock */
+"preferences.app.dock.title" = "Dock";
+
+/* Show in dock */
+"preferences.app.dock.description" = "在 Dock 栏显示";
+
+/* Hidden */
+"preferences.app.hidden.title" = "隐藏";
+
+/* Hide app */
+"preferences.app.hidden.description" = "隐藏应用";
+
+/* Appearance */
+"preferences.appearance.title" = "外观";
+
+/* Weight */
+"preferences.appearance.weight.title" = "权重";
+
+/* View WCAG compliance by weight, from normal to large */
+"preferences.appearance.weight.description" = "按权重查看WCAG合规性，从正常到大";
+
+/* Contrast */
+"preferences.appearance.contrast.title" = "对比度";
+
+/* View WCAG compliance by contrast, from 3:1 to 7:1 */
+"preferences.appearance.contrast.description" = "按对比查看WCAG合规性，从3:1到7:1";
+
+/* Contrast Value */
+"preferences.appearance.apca.title" = "对比值";
+
+/* View APCA contrast value by lightness contrast (Lc), from 30 to 75 */
+"preferences.appearance.apca.description" = "按亮度对比度 (Lc) 查看 APCA 对比值，从 30 到 75";
+
+/* Contrast Calculation Standard */
+"preferences.contrast.standard" = "对比度计算标准";
+
+/* Contrast ratio */
+"color.ratio" = "对比度比例";
+
+/* Contrast ratio is a measure of the difference in perceived brightness between two colors, used to calculate the contrast ratio. */
+"color.ratio.description" = "对比度比例是衡量两种颜色之间感知亮度差异的指标，用于计算对比度比例。";
+
+/* Contrast Value (Lc) */
+"color.lc" = "对比值 (Lc)";
+
+/* Lightness contrast (Lc) is a measure of the lightness difference between two colors, used to calculate the contrast value. */
+"color.lc.description" = "亮度对比度 (Lc) 是衡量两种颜色之间亮度差异的指标，用于计算对比值。";
+
+/* WCAG Compliance */
+"color.wcag" = "符合 WCAG 标准";
+
+/* APCA Contrast Reference */
+"color.apca" = "APCA 对比度参考";
+
+/* Foreground */
+"color.foreground" = "前景色";
+
+/* Background */
+"color.background" = "背景色";
+
+/* WCAG 3:1 */
+"color.wcag.30" = "WCAG 2 级别 AA 要求大文本（18pt / ~24px）或粗体文本（14pt / ~18.6px），以及非文本内容（如 UI）的对比度至少为 3:1。";
+
+/* WCAG 4.5:1 */
+"color.wcag.45" = "WCAG 2 级别 AA 要求普通文本的对比度至少为 4.5:1。WCAG 2 级别 AAA 要求大文本（18pt / ~24px）或粗体文本（14pt / ~18.6px）的对比度至少为 4.5:1。";
+
+/* WCAG 7:1 */
+"color.wcag.70" = "WCAG 2 级别 AAA 要求普通文本的对比度至少为 7:1。";
+
+/* APCA 30 */
+"color.apca.30" = "APCA >= 30 是基线文本和非文本内容的最低对比度。适用于较大文本、占位符和禁用元素。";
+
+/* APCA 45 */
+"color.apca.45" = "APCA >= 45 是标题文本的最低对比度。适用于大标题、导航元素和重要的 UI 组件。";
+
+/* APCA 60 */
+"color.apca.60" = "APCA >= 60 是标题文本的最低对比度。适用于副标题、说明文字和需要清晰可读的次要内容。";
+
+/* APCA 75 */
+"color.apca.75" = "APCA >= 75 是正文的最低对比度。适用于主要内容、正常大小的文本和扩展阅读材料。";
+
+/* Baseline */
+"color.apca.baseline" = "基准";
+
+/* Headline */
+"color.apca.headline" = "标题";
+
+/* Title */
+"color.apca.title" = "副标题";
+
+/* Body Text */
+"color.apca.body" = "正文";
+
+/* Pass */
+"color.wcag.pass" = "通过";
+
+/* Fail */
+"color.wcag.fail" = "未通过";
+
+/* Normal */
+"color.wcag.normal" = "正常";
+
+/* Large */
+"color.wcag.large" = "大";
+
+/* LG */
+"color.wcag.large.abbr" = "LG";
+
+/* Global shortcut */
+"splash.hotkey" = "全局快捷键";
+
+/* Launch at login */
+"splash.launch" = "登录时启动";
+
+/* Get started */
+"splash.start" = "开始使用";
+
+/* Pick */
+"color.pick" = "选择";
+
+/* Swap */
+"color.swap" = "交换";
+
+/* Swap colors */
+"color.swap.detail" = "交换颜色";
+
+/* Undo */
+"color.undo" = "撤销";
+
+/* Redo */
+"color.redo" = "重做";
+
+/* Pick foreground */
+"color.pick.foreground" = "选择前景色";
+
+/* Pick background */
+"color.pick.background" = "选择背景色";
+
+/* Copy */
+"color.copy" = "复制";
+
+/* Copy foreground */
+"color.copy.foreground" = "复制前景色";
+
+/* Copy background */
+"color.copy.background" = "复制背景色";
+
+/* Copy all as text */
+"color.copy.text" = "复制全部为文本";
+
+/* Copy all as JSON */
+"color.copy.data" = "复制全部为 JSON";
+
+/* Copied */
+"color.copy.toast" = "已复制";
+
+/* Copy current format */
+"color.copy.current" = "复制当前格式";
+
+/* Copy HEX values */
+"color.copy.hex" = "复制 Hex 值";
+
+/* Copy HSB values */
+"color.copy.hsb" = "复制 HSB 值";
+
+/* Copy HSL values */
+"color.copy.hsl" = "复制 HSL 值";
+
+/* Copy RGB values */
+"color.copy.rgb" = "复制 RGB 值";
+
+/* Copy OpenGL values */
+"color.copy.opengl" = "复制 OpenGL 值";
+
+/* Copy LAB values */
+"color.copy.lab" = "复制 LAB 值";
+
+/* System color picker */
+"color.system" = "系统颜色选择器";
+
+/* Use foreground system color picker */
+"color.system.foreground" = "使用前台系统颜色选择器";
+
+/* Use background system color picker */
+"color.system.background" = "使用背景系统颜色选择器";
+
+/* System foreground */
+"color.system.foreground.simple" = "系统前台";
+
+/* System background */
+"color.system.background.simple" = "系统背景";
+
+/* HEX format */
+"color.format.hex" = "Hex 格式";
+
+/* HSB format */
+"color.format.hsb" = "HSB 格式";
+
+/* HSL format */
+"color.format.hsl" = "HSL 格式";
+
+/* RGB format */
+"color.format.rgb" = "RGB 格式";
+
+/* OpenGL format */
+"color.format.opengl" = "OpenGL 格式";
+
+/* LAB format */
+"color.format.lab" = "LAB 格式";
+
+/* OKLCH format */
+"color.format.oklch" = "OKLCH 格式";
+
+/* Copy foreground */
+"menu.copy.foreground" = "复制前景色";
+
+/* Copy background */
+"menu.copy.background" = "复制背景色";
+
+/* Export */
+"menu.export" = "导出";
+
+/* About */
+"menu.about" = "关于";
+
+/* Help */
+"menu.help" = "帮助";
+
+/* Help description */
+"help.description" = "关于使用 Pika 的一切，从键盘快捷键到 URL 自动化。";
+
+/* Keyboard Shortcuts */
+"help.shortcuts" = "键盘快捷键";
+
+/* URL Triggers */
+"help.url_triggers" = "URL 触发器";
+
+/* URL Triggers description */
+"help.url_triggers.description" = "使用 pika:// URL 方案从其他应用程序自动化 Pika。您也可以在拾取或复制操作中附加格式，例如 pika://pick/foreground/hex。";
+
+/* Formats */
+"help.formats" = "格式";
+
+/* Open Source */
+"help.open_source" = "开源";
+
+/* Open Source description */
+"help.open_source.description" = "Pika 是免费的开源软件，在 GitHub 上开发和维护。欢迎贡献、错误报告和功能请求。";
+
+/* View on GitHub */
+"help.github" = "在 GitHub 上查看";
+
+/* Support on the Mac App Store */
+"help.mas" = "在 Mac App Store 支持";
+
+/* Check for updates */
+"menu.updates" = "检查更新";
+
+/* Preferences */
+"menu.preferences" = "设置";
+
+/* Pika Website */
+"menu.website" = "Pika 网站";
+
+/* Report Bug or Feedback */
+"menu.issue" = "报告反馈";
+
+/* Quit */
+"menu.quit" = "退出";
+
+/* Show color overlay after picking */
+"preferences.overlay.show" = "选取后显示颜色覆盖层";
+
+/* Duration: */
+"preferences.overlay.duration" = "持续时间";
+
+/* Sample preview text */
+"color.preview.sample" = "敏捷的棕色狐狸跳过了懒狗";
+
+/* Show foreground color on background color */
+"preferences.preview.show" = "在背景颜色上显示前景颜色";
+
+/* Toggle color preview */
+"color.preview.toggle" = "切换颜色预览";
+
+/* History */
+"history.title" = "历史记录";
+
+/* Toggle history */
+"history.toggle" = "切换历史记录";
+
+/* Apply foreground only */
+"history.apply.foreground" = "仅应用前景色";
+
+/* Apply background only */
+"history.apply.background" = "仅应用背景色";
+
+/* Remove from history */
+"history.remove" = "从历史记录中移除";
+
+/* Clear history */
+"history.clear" = "清除历史记录";

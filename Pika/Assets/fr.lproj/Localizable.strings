@@ -1,0 +1,410 @@
+/* Pika */
+"app.name" = "Pika";
+
+/* Version */
+"app.version" = "Version";
+
+/* Build */
+"app.build" = "Build";
+
+/* Unknown */
+"app.unknown" = "Inconnue";
+
+/* Designed by */
+"app.designed" = "Conçu par";
+
+/* Website */
+"app.website" = "Site web";
+
+/* GitHub */
+"app.github" = "GitHub";
+
+/* Mac App Store */
+"app.store.mas" = "Mac App Store";
+
+/* Downloaded from the internet */
+"app.store.download" = "Téléchargé depuis Internet";
+
+/* Global Shortcut */
+"preferences.hotkey.title" = "Raccourci principal";
+
+/* Set a global hotkey shortcut to invoke Pika */
+"preferences.hotkey.description" = "Définissez un raccourci pour lancer rapidement Pika";
+
+/* Copy Settings */
+"preferences.copy.title" = "Paramètres de copie";
+
+/* Export color for */
+"preferences.copy.export" = "Exporter la couleur pour";
+
+/* Example output */
+"preferences.copy.export.example" = "Exemple de sortie";
+
+/* Export Format */
+"preferences.copy.format" = "Format d'exportation";
+
+/* Unformatted */
+"preferences.copy.options.unformatted" = "Non formaté";
+
+/* Design Application */
+"preferences.copy.options.design" = "Logiciel de dessin";
+
+/* CSS */
+"preferences.copy.options.css" = "CSS";
+
+/* SwiftUI */
+"preferences.copy.options.swiftui" = "SwiftUI";
+
+/* Automatically copy color to clipboard on pick */
+"preferences.copy.automatic" = "Copier automatiquement la couleur dans le presse-papiers lors de la sélection";
+
+/* Color Format */
+"preferences.format.title" = "Format de couleur";
+
+/* Set your preferred display format for colors */
+"preferences.format.description" = "Définissez votre format de couleur préféré";
+
+/* Set your RGB color space */
+"preferences.space.description" = "Définissez votre espace colorimétrique RGB";
+
+/* System Default */
+"preferences.space.default" = "Par défaut";
+
+/* Hide Pika while picking */
+"preferences.pick.hide" = "Masquer Pika lors de la sélection";
+
+/* General Settings */
+"preferences.general.title" = "Réglages";
+
+/* Selection Settings */
+"preferences.selection.title" = "Sélection";
+
+/* Hide menu bar icon */
+"preferences.icon.description" = "Masquer l'icône de la barre des menus";
+
+/* Launch at login */
+"preferences.launch.description" = "Lancer au démarrage";
+
+/* Hide color names */
+"preferences.names.description" = "Masquer les noms de couleurs";
+
+/* Subscribe to beta releases */
+"preferences.beta.description" = "S'abonner aux versions bêta";
+
+/* Float above windows */
+"preferences.float.description" = "Flottez au-dessus des fenêtres";
+
+/* Always show Pika on launch */
+"preferences.show.description" = "Toujours afficher Pika au lancement";
+
+/* App Settings */
+"preferences.app.title" = "Application";
+
+/* Menu bar */
+"preferences.app.menubar.title" = "Barre de menus";
+
+/* Show in menu bar */
+"preferences.app.menubar.description" = "Afficher dans la barre de menu";
+
+/* Dock */
+"preferences.app.dock.title" = "Dock";
+
+/* Show in dock */
+"preferences.app.dock.description" = "Afficher dans le quai";
+
+/* Hidden */
+"preferences.app.hidden.title" = "Masquer";
+
+/* Hide app */
+"preferences.app.hidden.description" = "Masquer l'application";
+
+/* Appearance */
+"preferences.appearance.title" = "Apparence";
+
+/* Weight */
+"preferences.appearance.weight.title" = "Poids";
+
+/* View WCAG compliance by weight, from normal to large */
+"preferences.appearance.weight.description" = "Voir la conformité WCAG en poids, de normal à élevé";
+
+/* Contrast */
+"preferences.appearance.contrast.title" = "Contraste";
+
+/* View WCAG compliance by contrast, from 3:1 to 7:1 */
+"preferences.appearance.contrast.description" = "Voir la conformité WCAG en revanche, de 3:1 à 7:1";
+
+/* Contrast Value */
+"preferences.appearance.apca.title" = "Valeur de Contraste";
+
+/* View APCA contrast value by lightness contrast (Lc), from 30 to 75 */
+"preferences.appearance.apca.description" = "Voir la valeur de contraste APCA par contraste de luminosité (Lc), de 30 à 75";
+
+/* Contrast Calculation Standard */
+"preferences.contrast.standard" = "Standard de Calcul de Contraste";
+
+/* Contrast ratio */
+"color.ratio" = "Contraste";
+
+/* Contrast ratio is a measure of the difference in perceived brightness between two colors, used to calculate the contrast ratio. */
+"color.ratio.description" = "Le rapport de contraste est une mesure de la différence de luminosité perçue entre deux couleurs, utilisée pour calculer le rapport de contraste.";
+
+/* Contrast Value (Lc) */
+"color.lc" = "Valeur de Contraste (Lc)";
+
+/* Lightness contrast (Lc) is a measure of the lightness difference between two colors, used to calculate the contrast value. */
+"color.lc.description" = "Le contraste de luminosité (Lc) est une mesure de la différence de luminosité entre deux couleurs, utilisée pour calculer la valeur de contraste.";
+
+/* WCAG Compliance */
+"color.wcag" = "Conformité WCAG";
+
+/* APCA Contrast Reference */
+"color.apca" = "Référence de Contraste APCA";
+
+/* Foreground */
+"color.foreground" = "Premier plan";
+
+/* Background */
+"color.background" = "Arrière-plan";
+
+/* WCAG 3:1 */
+"color.wcag.30" = "Le niveau WCAG 2 AA Large requiert un contraste d'au moins 3:1 pour un text large (18pt / ~24px) ou en gras (14pt / ~18.6px), et pour les contenus différents d'un texte liés à l'interface utilisateur.";
+
+/* WCAG 4.5:1 */
+"color.wcag.45" = "Le niveau WCAG 2 AA requiert un contraste d'au moins 4.5:1 pour un texte normal. Le niveau WCAG 2 AAA Large requiert au moins un contraste de 4.5:1 pour un text large (18pt / ~24px) ou en gras (14pt / ~18.6px).";
+
+/* WCAG 7:1 */
+"color.wcag.70" = "Le niveau WCAG 2 AAA requiert un contraste d'au moins 7:1 pour un texte normal.";
+
+/* APCA 30 */
+"color.apca.30" = "APCA >= 30 est le contraste minimum pour le texte de base et le contenu non textuel. Convient pour du texte plus grand, des espaces réservés et des éléments désactivés.";
+
+/* APCA 45 */
+"color.apca.45" = "APCA >= 45 est le contraste minimum pour le texte d'en-tête. Convient pour de grands titres, des éléments de navigation et des composants d'interface importants.";
+
+/* APCA 60 */
+"color.apca.60" = "APCA >= 60 est le contraste minimum pour le texte de titre. Convient pour des sous-titres, des légendes et du contenu secondaire qui doit être clairement lisible.";
+
+/* APCA 75 */
+"color.apca.75" = "APCA >= 75 est le contraste minimum pour le texte de corps. Convient pour le contenu principal, le texte de taille normale et le matériel de lecture étendue.";
+
+/* Baseline */
+"color.apca.baseline" = "Base";
+
+/* Headline */
+"color.apca.headline" = "En-tête";
+
+/* Title */
+"color.apca.title" = "Titre";
+
+/* Body Text */
+"color.apca.body" = "Corps de texte";
+
+/* Pass */
+"color.wcag.pass" = "Conforme";
+
+/* Fail */
+"color.wcag.fail" = "Non conforme";
+
+/* Normal */
+"color.wcag.normal" = "Normal";
+
+/* Large */
+"color.wcag.large" = "Large";
+
+/* LG */
+"color.wcag.large.abbr" = "LG";
+
+/* Global shortcut */
+"splash.hotkey" = "Raccourci principal";
+
+/* Launch at login */
+"splash.launch" = "Lancer au démarrage";
+
+/* Get started */
+"splash.start" = "Démarrer";
+
+/* Pick */
+"color.pick" = "Sélectionner";
+
+/* Swap */
+"color.swap" = "Permuter";
+
+/* Swap colors */
+"color.swap.detail" = "Permuter les couleurs";
+
+/* Undo */
+"color.undo" = "Annuler";
+
+/* Redo */
+"color.redo" = "Refaire";
+
+/* Pick foreground */
+"color.pick.foreground" = "Sélectionner un premier plan";
+
+/* Pick background */
+"color.pick.background" = "Sélectionner un arrière-plan";
+
+/* Copy */
+"color.copy" = "Copier";
+
+/* Copy foreground */
+"color.copy.foreground" = "Copier le premier plan";
+
+/* Copy background */
+"color.copy.background" = "Copier l'arrière-plan";
+
+/* Copy all as text */
+"color.copy.text" = "Tout copier sous forme de texte";
+
+/* Copy all as JSON */
+"color.copy.data" = "Tout copier sous forme de JSON";
+
+/* Copied */
+"color.copy.toast" = "Copié";
+
+/* Copy current format */
+"color.copy.current" = "Copier le format actuel";
+
+/* Copy HEX values */
+"color.copy.hex" = "Copier les valeurs Hex";
+
+/* Copy HSB values */
+"color.copy.hsb" = "Copier les valeurs HSB";
+
+/* Copy HSL values */
+"color.copy.hsl" = "Copier les valeurs HSL";
+
+/* Copy RGB values */
+"color.copy.rgb" = "Copier les valeurs RGB";
+
+/* Copy OpenGL values */
+"color.copy.opengl" = "Copier les valeurs OpenGL";
+
+/* Copy LAB values */
+"color.copy.lab" = "Copier les valeurs LAB";
+
+/* System color picker */
+"color.system" = "Sélecteur de couleur système";
+
+/* Use foreground system color picker */
+"color.system.foreground" = "Sélecteur de couleurs du système de premier plan";
+
+/* Use background system color picker */
+"color.system.background" = "Sélecteur de couleurs du système d'arrière-plan";
+
+/* System foreground */
+"color.system.foreground.simple" = "Premier plan du système";
+
+/* System background */
+"color.system.background.simple" = "Fond du système";
+
+/* HEX format */
+"color.format.hex" = "Format Hex";
+
+/* HSB format */
+"color.format.hsb" = "Format HSB";
+
+/* HSL format */
+"color.format.hsl" = "Format HSL";
+
+/* RGB format */
+"color.format.rgb" = "Format RGB";
+
+/* OpenGL format */
+"color.format.opengl" = "Format OpenGL";
+
+/* LAB format */
+"color.format.lab" = "Format LAB";
+
+/* OKLCH format */
+"color.format.oklch" = "Format OKLCH";
+
+/* Copy foreground */
+"menu.copy.foreground" = "Copier le premier plan";
+
+/* Copy background */
+"menu.copy.background" = "Copier l'arrière-plan";
+
+/* Export */
+"menu.export" = "Exporter";
+
+/* About */
+"menu.about" = "À propos";
+
+/* Help */
+"menu.help" = "Aide";
+
+/* Help description */
+"help.description" = "Tout ce que vous devez savoir sur l'utilisation de Pika, des raccourcis clavier à l'automatisation par URL.";
+
+/* Keyboard Shortcuts */
+"help.shortcuts" = "Raccourcis clavier";
+
+/* URL Triggers */
+"help.url_triggers" = "Actions URL";
+
+/* URL Triggers description */
+"help.url_triggers.description" = "Automatisez Pika depuis d'autres applications en utilisant le schéma URL pika://. Vous pouvez aussi ajouter un format aux actions de sélection ou de copie, par ex. pika://pick/foreground/hex.";
+
+/* Formats */
+"help.formats" = "Formats";
+
+/* Open Source */
+"help.open_source" = "Open Source";
+
+/* Open Source description */
+"help.open_source.description" = "Pika est gratuit et open source, développé et maintenu sur GitHub. Les contributions, rapports de bugs et demandes de fonctionnalités sont toujours les bienvenus.";
+
+/* View on GitHub */
+"help.github" = "Voir sur GitHub";
+
+/* Support on the Mac App Store */
+"help.mas" = "Soutenir sur le Mac App Store";
+
+/* Check for updates */
+"menu.updates" = "Rechercher des mises à jour";
+
+/* Preferences */
+"menu.preferences" = "Paramètres";
+
+/* Pika website */
+"menu.website" = "Site web de Pika";
+
+/* Report feedback */
+"menu.issue" = "Signaler des commentaires";
+
+/* Quit */
+"menu.quit" = "Quitter";
+
+/* Show color overlay after picking */
+"preferences.overlay.show" = "Afficher la superposition de couleur après la sélection";
+
+/* Duration: */
+"preferences.overlay.duration" = "Durée";
+
+/* History */
+"history.title" = "Historique";
+
+/* Toggle history */
+"history.toggle" = "Activer/désactiver l'historique";
+
+/* Apply foreground only */
+"history.apply.foreground" = "Appliquer le premier plan uniquement";
+
+/* Apply background only */
+"history.apply.background" = "Appliquer l'arrière-plan uniquement";
+
+/* Remove from history */
+"history.remove" = "Retirer de l'historique";
+
+/* Clear history */
+"history.clear" = "Effacer l'historique";
+
+/* Sample preview text */
+"color.preview.sample" = "Le rapide renard brun saute par-dessus le chien paresseux";
+
+/* Show preview */
+"preferences.preview.show" = "Afficher la couleur de premier plan sur la couleur d'arrière-plan";
+
+/* Toggle color preview */
+"color.preview.toggle" = "Activer/désactiver l'aperçu des couleurs";

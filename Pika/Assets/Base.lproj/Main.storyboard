@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24506"/>
+    </dependencies>
+    <scenes>
+        <!--Application-->
+        <scene sceneID="JPo-4y-FX3">
+            <objects>
+                <application id="hnw-xV-0zn" sceneMemberID="viewController">
+                    <menu key="mainMenu" title="Main Menu" systemMenu="main" id="AYu-sK-qS6">
+                        <items>
+                            <menuItem title="Pika" id="1Xt-HY-uBw">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Pika" systemMenu="apple" id="uQy-DD-JDr">
+                                    <items>
+                                        <menuItem title="About Pika" id="5kV-Vb-QxS">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="openAboutWindow:" target="Voe-Tx-rLC" id="7Y6-u1-ecJ"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="VOq-y0-SEH"/>
+                                        <menuItem title="Check for updates…" allowsKeyEquivalentWhenHidden="YES" id="BOF-NM-1cW">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="checkForUpdates:" target="Voe-Tx-rLC" id="v8O-zO-w9O"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Preferences…" keyEquivalent="," allowsKeyEquivalentWhenHidden="YES" id="NQA-cg-qc7">
+                                            <connections>
+                                                <action selector="openPreferencesWindow:" target="Voe-Tx-rLC" id="hP4-NV-Q37"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="wFC-TO-SCJ"/>
+                                        <menuItem title="Services" hidden="YES" enabled="NO" id="NMo-om-nkz">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Services" systemMenu="services" id="hz9-B4-Xy5"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" hidden="YES" id="4je-JR-u6R"/>
+                                        <menuItem title="Hide Pika" hidden="YES" enabled="NO" keyEquivalent="h" allowsKeyEquivalentWhenHidden="YES" id="Olw-nP-bQN">
+                                            <connections>
+                                                <action selector="hide:" target="Ady-hI-5gd" id="PnN-Uc-m68"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Hide Others" hidden="YES" enabled="NO" keyEquivalent="h" allowsKeyEquivalentWhenHidden="YES" id="Vdr-fp-XzO">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                            <connections>
+                                                <action selector="hideOtherApplications:" target="Ady-hI-5gd" id="VT4-aY-XCT"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Show All" hidden="YES" enabled="NO" id="Kd2-mp-pUS">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="unhideAllApplications:" target="Ady-hI-5gd" id="Dhg-Le-xox"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" hidden="YES" id="kCx-OE-vgT"/>
+                                        <menuItem title="Quit Pika" keyEquivalent="q" allowsKeyEquivalentWhenHidden="YES" id="4sb-4s-VLi">
+                                            <connections>
+                                                <action selector="terminate:" target="Ady-hI-5gd" id="Te7-pn-YzF"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Edit" allowsKeyEquivalentWhenHidden="YES" id="5QF-Oa-p0T">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Edit" id="W48-6f-4Dl">
+                                    <items>
+                                        <menuItem title="Undo" keyEquivalent="z" allowsKeyEquivalentWhenHidden="YES" id="dRJ-4n-Yzg">
+                                            <connections>
+                                                <action selector="triggerUndo:" target="Voe-Tx-rLC" id="LnX-Qb-nAD"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Redo" keyEquivalent="Z" allowsKeyEquivalentWhenHidden="YES" id="6dh-zS-Vam">
+                                            <connections>
+                                                <action selector="triggerRedo:" target="Voe-Tx-rLC" id="Q60-u4-qLU"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="WRV-NI-Exz"/>
+                                        <menuItem title="Copy foreground" keyEquivalent="c" allowsKeyEquivalentWhenHidden="YES" id="x3v-GG-iWU">
+                                            <connections>
+                                                <action selector="triggerCopyForeground:" target="Voe-Tx-rLC" id="ipW-BX-WJz"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Copy background" keyEquivalent="C" allowsKeyEquivalentWhenHidden="YES" id="p7U-sR-JqZ">
+                                            <connections>
+                                                <action selector="triggerCopyBackground:" target="Voe-Tx-rLC" id="x1x-3U-eq3"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="qXi-VF-aR5"/>
+                                        <menuItem title="Copy all as text" allowsKeyEquivalentWhenHidden="YES" id="D8e-06-QFY">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerCopyBackground:" target="Voe-Tx-rLC" id="gum-gU-6N8"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Copy all as JSON" allowsKeyEquivalentWhenHidden="YES" id="U40-Ip-3Uj">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerCopyBackground:" target="Voe-Tx-rLC" id="C9Z-dn-Ddu"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="myp-6O-wWD"/>
+                                        <menuItem title="Close window" keyEquivalent="w" allowsKeyEquivalentWhenHidden="YES" id="VpE-fH-2gc">
+                                            <connections>
+                                                <action selector="performClose:" target="Ady-hI-5gd" id="rJH-vS-Moe"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Eyedroppers" allowsKeyEquivalentWhenHidden="YES" id="dNS-BC-3MB">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Eyedroppers" id="KHB-9b-hO2">
+                                    <items>
+                                        <menuItem title="Pick foreground..." keyEquivalent="d" allowsKeyEquivalentWhenHidden="YES" id="Nec-cr-B3a">
+                                            <connections>
+                                                <action selector="triggerPickForeground:" target="Ady-hI-5gd" id="mQw-SX-31J"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Pick background..." keyEquivalent="D" allowsKeyEquivalentWhenHidden="YES" id="YF5-6a-ACB">
+                                            <connections>
+                                                <action selector="triggerPickBackground:" target="Ady-hI-5gd" id="gqy-M9-vRu"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="DMb-e0-vJg"/>
+                                        <menuItem title="Use system picker for foreground" keyEquivalent="s" allowsKeyEquivalentWhenHidden="YES" id="hMH-To-rZ9">
+                                            <connections>
+                                                <action selector="triggerSystemPickerForeground:" target="Ady-hI-5gd" id="PCg-9B-kjb"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Use system picker for background" keyEquivalent="S" allowsKeyEquivalentWhenHidden="YES" id="CnG-MW-7x1">
+                                            <connections>
+                                                <action selector="triggerSystemPickerBackground:" target="Ady-hI-5gd" id="ND4-YV-SIu"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="dxL-CK-7Ia"/>
+                                        <menuItem title="Swap colors" keyEquivalent="x" allowsKeyEquivalentWhenHidden="YES" id="6j0-AT-P3M">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerSwap:" target="Ady-hI-5gd" id="Gu5-Cw-s7r"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="hst-Ry-sep"/>
+                                        <menuItem title="Toggle history" keyEquivalent="h" allowsKeyEquivalentWhenHidden="YES" id="tgl-Hs-mnu">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerToggleHistory:" target="Voe-Tx-rLC" id="tgl-Hs-con"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Previous history item" keyEquivalent="" allowsKeyEquivalentWhenHidden="YES" id="hst-Pv-mnu">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerHistoryPrevious:" target="Voe-Tx-rLC" id="hst-Pv-con"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Next history item" keyEquivalent="" allowsKeyEquivalentWhenHidden="YES" id="hst-Nx-mnu">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerHistoryNext:" target="Voe-Tx-rLC" id="hst-Nx-con"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Delete history item" keyEquivalent="" allowsKeyEquivalentWhenHidden="YES" id="hst-Dl-mnu">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="triggerHistoryDelete:" target="Voe-Tx-rLC" id="hst-Dl-con"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="r0x-k7-3Pf"/>
+                                        <menuItem title="Format" allowsKeyEquivalentWhenHidden="YES" id="jQ5-Ak-Ocb" userLabel="Format">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Eyedroppers" id="z8G-HT-ae8">
+                                                <items>
+                                                    <menuItem title="Hex" keyEquivalent="1" allowsKeyEquivalentWhenHidden="YES" id="rJ3-3M-xcY" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatHex:" target="Voe-Tx-rLC" id="Af2-aY-0wg"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="RGB" keyEquivalent="2" allowsKeyEquivalentWhenHidden="YES" id="Jrv-mf-bNr" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatRGB:" target="Voe-Tx-rLC" id="FEh-HC-sTM"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="HSB" keyEquivalent="3" allowsKeyEquivalentWhenHidden="YES" id="GfU-Et-UCF" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatHSB:" target="Voe-Tx-rLC" id="qVC-wE-1o6"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="HSL" keyEquivalent="4" allowsKeyEquivalentWhenHidden="YES" id="t7X-bM-FAM" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatHSL:" target="Voe-Tx-rLC" id="u6q-Ow-iJq"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="LAB" keyEquivalent="5" allowsKeyEquivalentWhenHidden="YES" id="Nwx-nK-ndW" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatLAB:" target="Voe-Tx-rLC" id="Lvn-QU-223"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="OpenGL" keyEquivalent="6" allowsKeyEquivalentWhenHidden="YES" id="caq-wZ-Zn0" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatOpenGL:" target="Voe-Tx-rLC" id="d59-fh-wXc"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                    <menuItem title="OKLCH" keyEquivalent="7" allowsKeyEquivalentWhenHidden="YES" id="oKl-Ch-7fM" userLabel="Format">
+                                                        <connections>
+                                                            <action selector="triggerFormatOKLCH:" target="Voe-Tx-rLC" id="oKl-Cn-8gN"/>
+                                                        </connections>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                            <connections>
+                                                <action selector="triggerSwap:" target="Ady-hI-5gd" id="0rg-qs-lik"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Help" id="wpr-3q-Mcd">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Help" systemMenu="help" id="F2S-fz-NVQ">
+                                    <items>
+                                        <menuItem title="Pika website" keyEquivalent="?" id="FKE-Sm-Kum">
+                                            <connections>
+                                                <action selector="openWebsite:" target="Voe-Tx-rLC" id="vQG-LA-1ix"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Report feedback" id="hxD-2G-mEq">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="openGitHubIssue:" target="Voe-Tx-rLC" id="7Ag-IO-qo8"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                    <connections>
+                        <outlet property="delegate" destination="Voe-Tx-rLC" id="PrD-fu-P6m"/>
+                    </connections>
+                </application>
+                <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="Pika" customModuleProvider="target"/>
+                <customObject id="YLy-65-1bz" customClass="NSFontManager"/>
+                <customObject id="Ady-hI-5gd" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="75" y="0.0"/>
+        </scene>
+    </scenes>
+</document>
